@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Pokemon search</h1>
+        <div class="search">
+            <input class="search__input" type="text" name="search" id="search" placeholder="Enter the pokemon name...">
+            <button class="search__btn" type="button">Search</button>
+        </div>
+        <p class="search__error"></p>
+        <div class="pokemon-card">
+            <h2 class="pokemon__name"></h2>
+            <div class="pokemon__img-wrap">
+                <img class="pokemon__img" alt="pokemon">
+            </div>
+            <h3 class="pokemon__section-title">Сharacteristics: </h3>
+            <ul class="pokemon__stats">
+                <li><strong>Weight:</strong> <span class="pokemon__weight"></span></li>
+                <li><strong>Height:</strong> <span class="pokemon__height"></span></li>
+                <li><strong>ID:</strong> <span class="pokemon__id"></span></li>
+            </ul>
+            <h4 class="pokemon__section-title">Types: </h4>
+            <p class="pokemon__types"></p>
+        </div>
+        <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,95 @@
+@font-face {
+    font-family: 'B612';
+    src: url('fonts/B612/B612-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'B612';
+    src: url('fonts/B612/B612-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+:root {
+    --title: #40405c;
+    --text: #a37583;
+    --color3: #d1bcb4;
+    --window: #e0e6c7;
+    --back: #f4f9f8;
+}
+
+body {
+    font-family: 'B612', sans-serif;
+    font-size: 20px;
+    background-color: var(--back);
+    color: var(--title);
+    overflow: hidden;
+}
+
+.container {
+    margin: 0;
+    padding: 20px;
+    max-width: 420px;
+}
+
+.search {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.search__input {
+    padding: 14px 18px;
+    font-size: 22px;
+    color: var(--title);
+    background-color: var(--window);
+    border: 2px solid var(--color3);
+    border-radius: 10px;
+}
+
+.search__btn {
+    padding: 14px 24px;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--back);
+    background-color: var(--text);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.search__error {
+    min-height: 28px;
+    margin-bottom: 12px;
+    color: var(--text);
+    font-size: 18px;
+}
+
+.pokemon-card.active {
+    display: flex;
+    flex-direction: column;
+    gap: 24px; 
+}
+
+
+.pokemon-card {
+    display: none;
+}
+
+.pokemon__img {
+    width: 200px;
+    height: 200px;
+}
+
+ul {
+    list-style: none;
+}
